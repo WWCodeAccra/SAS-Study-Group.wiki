@@ -27,3 +27,19 @@ http://www.sas.com/en_us/software/university-edition/goaws/register.html
 http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html
 ###### Ensure the version you are downloading is Oracle VM VirtualBox 4.3.16 or later
 
+### To set up SAS Studio on Windows:
+* Launch the Oracle VirtualBox you just downloaded
+* Follow the setup wizard to install Oracle VirtualBox and any necessary tools. 
+* Open Oracle Virtual Box
+* Open SAS file with extension .OVA from within Oracle VirtualBox
+
+### Here are some pictures to help:
+##### Signing up for SAS
+     * 1. Create an account on www.sas.com. 
+	* Click: http://www.sas.com/en_us/software/university-edition.html#m=get-free-software
+	* Choose “Download now” under “Direct Download”.
+
+
+
+
+
