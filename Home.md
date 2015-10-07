@@ -4,12 +4,12 @@
 SAS is an integrated system of software solutions that enables you to perform several tasks. SAS stands for Statistical Analysis Software. 
 
 ## What is SAS used for?
-(1) Data entry, retrieval, and management 
-(2) Report writing and graphics design
-(3) Statistical and mathematical analysis
-(4) Business forecasting and decision support 
-(5) Operations research and project management 
-(6) Applications development
+*(1) Data entry, retrieval, and management 
+*(2) Report writing and graphics design
+*(3) Statistical and mathematical analysis
+*(4) Business forecasting and decision support 
+*(5) Operations research and project management 
+*(6) Applications development
 
 ## Which tools do I need?
 The SAS Studio (free version of SAS) provides the tools and interfaces essential to writing programs in SAS. Visit: www.sas.com for more details.
