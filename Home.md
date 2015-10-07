@@ -1,4 +1,4 @@
-#  Welcome to the Women Who Code Accra SAS-Study-Group!
+#  Welcome to the SAS-Study-Group (of WWCode Accra)!
 
 ## What is SAS?
 SAS is an integrated system of software solutions that enables you to perform several tasks. SAS stands for Statistical Analysis Software. 
