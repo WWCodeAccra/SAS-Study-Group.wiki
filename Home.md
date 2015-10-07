@@ -1,4 +1,4 @@
-#  Welcome to the SAS-Study-Group wiki!
+#  Welcome to the Women Who Code Accra SAS-Study-Group!
 
 ## What is SAS?
 SAS is an integrated system of software solutions that enables you to perform several tasks. SAS stands for Statistical Analysis Software. 
@@ -25,5 +25,5 @@ http://www.sas.com/en_us/software/university-edition/goaws/register.html
 
 ### VM Ware/ Oracle VirtualBox (VirtualBox is Recommended): 
 http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html
-####### Ensure the version you are downloading is Oracle VM VirtualBox 4.3.16 or later
+###### Ensure the version you are downloading is Oracle VM VirtualBox 4.3.16 or later
 
